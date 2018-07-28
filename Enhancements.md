@@ -9,4 +9,20 @@ _Schematic system for generating tables can be seen in this diagram:_
 
 If the name of the new table is set correctly: when you click on the tree element with the appropriate name - new table of this type will be generated and shown. All the listed fields of the table correspond to those specified in the specific table factory. The data displayed in the table was obtained from the corresponding wrapper.
 
-TreeItem lable name to TableType enum conversation is done in `getEnumFromString(Class<T> c, String string)` method of [SBTabTreeController](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab).
+TreeItem lable name to TableType enum conversation is done in following `getEnumFromString(Class<T> c, String string)` method of [SBTabTreeController](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab):
+
+```java
+	/**
+	 * A common method for all enums since they can't have another base class
+	 */
+	public static <T extends Enum<T>> T getEnumFromString(Class<T> c, String string) {
+		if (c != null && string != null) {
+			try {
+				return Enum.valueOf(c, string.trim().replaceAll(" ", "_").toUpperCase());
+			} catch (IllegalArgumentException ex) {
+				//
+			}
+		}
+		return null;
+	}
+```
