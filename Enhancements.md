@@ -6,3 +6,7 @@ _Schematic system for generating tables can be seen in this diagram:_
 [[/images/TableView.png|Schematic system for generating table views]]
 
 [!] To implement a new table user must define a new [TableType](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab/services/TableType.java) that will match the name of the displayed item in the navigation pane(TreeItem). More information about you can find in TableType class [description](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab/services/TableType.java).
+
+If the name of the new table is set correctly: when you click on the tree element with the appropriate name - new table of this type will be generated and shown. All the listed fields of the table correspond to those specified in the specific table factory. The data displayed in the table was obtained from the corresponding wrapper.
+
+TreeItem lable name to TableType enum conversation is done in `getEnumFromString(Class<T> c, String string)` method of [SBTabTreeController](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab).
