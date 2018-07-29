@@ -9,7 +9,7 @@ _Schematic system for generating tables can be seen in this diagram:_
 
 If the name of the new table is set correctly: when you click on the tree element with the appropriate name - new table of this type will be generated and shown. All the listed fields of the table correspond to those specified in the specific table factory. The data displayed in the table was obtained from the corresponding wrapper.
 
-TreeItem lable name to TableType enum conversation is done in following `getEnumFromString(Class<T> c, String string)` method of [SBTabTreeController](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab):
+TreeItem lable name to TableType enum conversion is done in following `getEnumFromString(Class<T> c, String string)` method of [SBTabTreeController](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab):
 
 ```java
 	/**
@@ -26,3 +26,9 @@ TreeItem lable name to TableType enum conversation is done in following `getEnum
 		return null;
 	}
 ```
+
+## Menu bar
+The simple menu bar can be created with help of [SBTabMenuBar](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab/utils/SBTabMenuBar.java). The `addMenuBarItem()` method returns the decorated instance of the class, which makes it possible to proceed with the extension without any need to refer to the corresponding variable while adding new items to the menu bar. Final context can be retrieved with `getContext()` method.
+
+## Tabs generation
+The process of generating tabs is relatively trivial. For a more detailed description see [SBTabTabsComposer](https://github.com/draeger-lab/SBTabEditor/blob/master/src/main/java/de/sbtab/utils/SBTabTabsComposer.java).
