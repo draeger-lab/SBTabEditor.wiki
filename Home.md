@@ -1,8 +1,8 @@
 Welcome to the SBTabEditor wiki! Here are some resources to help you get started.
 * [Home](https://github.com/draeger-lab/SBTabEditor/wiki)
-  * [Introduction](https://github.com/draeger-lab/SBTabEditor/wiki/Introduction)
   * [Releases](https://github.com/draeger-lab/SBTabEditor/releases)
   * [Reporting Issues](https://github.com/draeger-lab/SBTabEditor/issues)
+* [Introduction](https://github.com/draeger-lab/SBTabEditor/wiki/Introduction)
 * [Enhancements](https://github.com/draeger-lab/SBTabEditor/wiki/Enhancements)
   * [Table Generation](https://github.com/draeger-lab/SBTabEditor/wiki/Enhancements#table-generation)
   * [Menu Bar](https://github.com/draeger-lab/SBTabEditor/wiki/Enhancements#menu-bar)
