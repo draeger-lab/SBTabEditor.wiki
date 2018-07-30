@@ -1,6 +1,6 @@
 Welcome to the SBTabEditor wiki! Here are some resources to help you get started.
 * [Home](https://github.com/draeger-lab/SBTabEditor/wiki)
-  * [Introduction](//)
+  * [Introduction](https://github.com/draeger-lab/SBTabEditor/wiki/Introduction)
   * [Releases](https://github.com/draeger-lab/SBTabEditor/releases)
   * [Reporting Issues](https://github.com/draeger-lab/SBTabEditor/issues)
 * [Enhancements](https://github.com/draeger-lab/SBTabEditor/wiki/Enhancements)
