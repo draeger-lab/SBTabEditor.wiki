@@ -1,2 +1,3 @@
 # Introduction
 [[/images/editor.png|Schematic system for generating table views]]
+SBTabEditor is intended for editing SBML files. Each individual entity is displayed as a separate table. The system for generating individual tables is implemented in a modular fashion, which allows you to add or remove tables without affecting the overall functionality of the application. For more information, please refer to the appropriate section.
